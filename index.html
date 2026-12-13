@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Xavier Chong — ASC 740 &amp; AI Tax Automation</title>
-<meta name="description" content="Xavier Chong, Manager, Income Tax and CPA (Washington) — ASC 740 tax provision and AI tax automation projects, including T2 Schedule 1 extraction mapped into OneSource Tax Provision for RTP." />
+<meta name="description" content="Xavier Chong, Manager, Income Tax and CPA (Washington) — ASC 740 tax provision and AI tax automation projects, including a T2 export and Schedule 1 extraction tool mapped into OneSource Tax Provision for RTP and compliance data review." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +26,7 @@
     <div>
       <div class="hero-meta">Manager, Income Tax · Toronto · CPA (Washington)</div>
       <h1>ASC 740 expertise, <em>built into AI tools</em> for tax.</h1>
-      <p>I'm a Manager, Income Tax at a large public multinational, leading quarterly and annual ASC 740 provisions — current and deferred tax, ETR analysis, FIN 48, valuation allowance and 10-Q/10-K disclosures. I also build AI and automation tools that extract, map and validate tax data, including a T2 Schedule 1 extraction tool that maps return adjustments into OneSource Tax Provision for return-to-provision review.</p>
+      <p>I'm a Manager, Income Tax at a large public multinational, leading quarterly and annual ASC 740 provisions — current and deferred tax, ETR analysis, FIN 48, valuation allowance and 10-Q/10-K disclosures. I also build AI and automation tools that extract, map and validate tax data, including a T2 export tool that extracts Schedule 1 adjustments, maps them into OneSource Tax Provision for return-to-provision review, and validates the underlying compliance data.</p>
       <p class="hero-cta"><a href="automation.html">See the AI projects →</a></p>
     </div>
     <div class="hero-visual">
@@ -51,7 +51,7 @@
       <a href="automation.html" class="page-card">
         <div class="page-card-num">01</div>
         <div class="page-card-title">AI &amp; Automation</div>
-        <div class="page-card-desc">AI projects I built for tax: T2 Schedule 1 extraction into OneSource RTP, a Part XIII Snowflake platform, withholding, instalment and dashboard tools.</div>
+        <div class="page-card-desc">AI projects I built for tax: T2 export and Schedule 1 extraction for OneSource RTP and compliance review, a Part XIII Snowflake platform, withholding, instalment and dashboard tools.</div>
       </a>
       <a href="provision.html" class="page-card">
         <div class="page-card-num">02</div>
@@ -73,18 +73,19 @@
     <div class="section-label reveal">Featured AI Project</div>
     <div class="flagship reveal">
       <div>
-        <h2>T2 Schedule 1 → OneSource RTP, <em>automated</em>.</h2>
-        <p>I developed a tool that extracts Schedule 1 adjustment information from Canadian T2 returns and automatically maps each item into OneSource Tax Provision categories for return-to-provision (RTP) review — replacing manual re-keying and spreadsheet mapping with a traceable, reviewer-ready workflow.</p>
+        <h2>T2 export → RTP <em>and</em> compliance review, automated.</h2>
+        <p>I developed a tool that exports and extracts Schedule 1 adjustment information from Canadian T2 returns, automatically maps each item into OneSource Tax Provision categories for return-to-provision (RTP) review, and cross-checks the same data for compliance review — so one extraction serves both the provision true-up and the return review, with full traceability instead of manual re-keying.</p>
         <div class="project-tags">
-          <span class="tag">AI extraction</span><span class="tag">T2 Schedule 1</span><span class="tag">OneSource Tax Provision</span><span class="tag">RTP</span><span class="tag">Human review</span>
+          <span class="tag">AI extraction</span><span class="tag">T2 Schedule 1</span><span class="tag">OneSource Tax Provision</span><span class="tag">RTP</span><span class="tag">Compliance review</span><span class="tag">Human review</span>
         </div>
         <p class="flagship-link"><a href="automation.html">Read the case study →</a></p>
       </div>
+      <div class="project-visual flagship-visual" role="img" aria-label="Animated illustration: T2 document scanned and flowing into OneSource RTP and compliance review"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="40" y="25" width="110" height="130" rx="8" class="pv-card"/><line x1="60" y1="55" x2="130" y2="55" class="pv-line"/><line x1="60" y1="80" x2="130" y2="80" class="pv-line pv-delay1"/><line x1="60" y1="105" x2="110" y2="105" class="pv-line pv-delay2"/><rect x="40" y="25" width="110" height="130" rx="8" class="pv-scanbox"/><line x1="45" y1="35" x2="145" y2="35" class="pv-scan"/><path d="M160 70 C 240 70, 260 55, 340 55" class="pv-flow"/><path d="M160 115 C 240 115, 260 130, 340 130" class="pv-flow pv-delay1"/><circle cx="250" cy="62" r="6" class="pv-dot"/><circle cx="250" cy="122" r="6" class="pv-dot pv-delay1"/><rect x="350" y="25" width="230" height="58" rx="10" class="pv-card"/><text x="375" y="60" class="pv-text">OneSource RTP</text><path d="M530 54 l10 10 l18 -20" class="pv-check"/><rect x="350" y="100" width="230" height="58" rx="10" class="pv-card"/><text x="375" y="135" class="pv-text">Compliance review</text><path d="M530 129 l10 10 l18 -20" class="pv-check pv-delay1"/></svg></div>
       <ol class="flow-steps">
         <li><span>01</span><strong>Extract</strong><p>Pull Schedule 1 line items and adjustment amounts from the T2 return.</p></li>
         <li><span>02</span><strong>Map</strong><p>Map each adjustment to the correct OneSource provision category and adjustment code.</p></li>
-        <li><span>03</span><strong>Validate</strong><p>Flag unmapped, unusual or out-of-balance items before they reach the provision.</p></li>
-        <li><span>04</span><strong>Review</strong><p>Reviewer confirms the RTP true-up with full traceability back to the as-filed return.</p></li>
+        <li><span>03</span><strong>Validate</strong><p>Flag unmapped, unusual or out-of-balance items, and surface compliance exceptions in the return data itself.</p></li>
+        <li><span>04</span><strong>Review</strong><p>Reviewer confirms the RTP true-up and clears compliance flags, traced back to the as-filed return.</p></li>
       </ol>
     </div>
     <p class="prototype-note reveal">Project descriptions are anonymized and shown with prototype visuals only — no employer or client data.</p>

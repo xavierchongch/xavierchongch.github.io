@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI &amp; Automation Projects | Xavier Chong</title>
-<meta name="description" content="AI and automation projects built by Xavier Chong for tax: T2 Schedule 1 extraction mapped into OneSource Tax Provision for RTP, Part XIII Snowflake platform, Reg 105, instalment and dashboard tools." />
+<meta name="description" content="AI and automation projects built by Xavier Chong for tax: T2 export and Schedule 1 extraction mapped into OneSource Tax Provision for RTP and compliance data review, Part XIII Snowflake platform, Reg 105, instalment and dashboard tools." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,16 +45,17 @@
         <div class="project-num">01 / 06</div>
         <div>
           <div class="project-header">
-            <h3>T2 Schedule 1 Extraction &amp; RTP Mapping Tool</h3>
+            <h3>T2 Export, Schedule 1 Extraction &amp; Compliance Review Tool</h3>
             <span class="project-arrow">→</span>
           </div>
-          <p class="project-tagline">AI extraction of T2 Schedule 1 adjustments, automatically mapped into OneSource Tax Provision for return-to-provision review.</p>
+          <p class="project-tagline">One T2 export, two reviews: Schedule 1 adjustments mapped into OneSource Tax Provision for RTP, and the same data validated for compliance review.</p>
+          <div class="project-visual" role="img" aria-label="Animated illustration: T2 document scanned and flowing into OneSource RTP and compliance review"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="40" y="25" width="110" height="130" rx="8" class="pv-card"/><line x1="60" y1="55" x2="130" y2="55" class="pv-line"/><line x1="60" y1="80" x2="130" y2="80" class="pv-line pv-delay1"/><line x1="60" y1="105" x2="110" y2="105" class="pv-line pv-delay2"/><rect x="40" y="25" width="110" height="130" rx="8" class="pv-scanbox"/><line x1="45" y1="35" x2="145" y2="35" class="pv-scan"/><path d="M160 70 C 240 70, 260 55, 340 55" class="pv-flow"/><path d="M160 115 C 240 115, 260 130, 340 130" class="pv-flow pv-delay1"/><circle cx="250" cy="62" r="6" class="pv-dot"/><circle cx="250" cy="122" r="6" class="pv-dot pv-delay1"/><rect x="350" y="25" width="230" height="58" rx="10" class="pv-card"/><text x="375" y="60" class="pv-text">OneSource RTP</text><path d="M530 54 l10 10 l18 -20" class="pv-check"/><rect x="350" y="100" width="230" height="58" rx="10" class="pv-card"/><text x="375" y="135" class="pv-text">Compliance review</text><path d="M530 129 l10 10 l18 -20" class="pv-check pv-delay1"/></svg></div>
           <div class="project-tags">
-            <span class="tag">AI extraction</span><span class="tag">T2 Schedule 1</span><span class="tag">Mapping engine</span><span class="tag">OneSource Tax Provision</span><span class="tag">RTP</span><span class="tag">Sch 4</span><span class="tag">Sch 8</span><span class="tag">EIFEL</span>
+            <span class="tag">AI extraction</span><span class="tag">T2 Schedule 1</span><span class="tag">Mapping engine</span><span class="tag">OneSource Tax Provision</span><span class="tag">RTP</span><span class="tag">Compliance review</span><span class="tag">Sch 4</span><span class="tag">Sch 8</span><span class="tag">EIFEL</span>
           </div>
           <div class="project-detail">
             <div class="project-detail-inner">
-              <p><strong>The problem:</strong> RTP review meant manually reading T2 Schedule 1 adjustments entity by entity and re-mapping them into OneSource Tax Provision categories — slow, inconsistent and hard to trace. <strong>The tool:</strong> I developed an extraction and mapping workflow that pulls Schedule 1 information from the as-filed T2, maps each adjustment to its provision category and adjustment code, and presents a reviewer-ready RTP package tied back to the return.</p>
+              <p><strong>The problem:</strong> RTP review meant manually reading T2 Schedule 1 adjustments entity by entity and re-mapping them into OneSource Tax Provision categories, while compliance review re-checked much of the same return data separately — slow, inconsistent and hard to trace. <strong>The tool:</strong> I developed a T2 export and extraction workflow that pulls Schedule 1 information from the as-filed return once, maps each adjustment to its provision category and adjustment code for RTP, and runs compliance checks over the same structured data, presenting one reviewer-ready package tied back to the return.</p>
               <figure class="prototype-preview">
                 <img src="automation_t2_extract.svg" alt="T2 return review interface showing adjustment code mapping" loading="lazy" />
                 <figcaption class="prototype-badge">Prototype for demo only</figcaption>
@@ -63,6 +64,7 @@
                 <li><span class="bullet-label">Extract</span><span>Extract Schedule 1 line items, descriptions and amounts from T2 returns into structured data, instead of manual re-keying.</span></li>
                 <li><span class="bullet-label">Map</span><span>Automatically map each adjustment to OneSource Tax Provision categories and adjustment codes, with permanent vs. temporary treatment identified for RTP.</span></li>
                 <li><span class="bullet-label">Validate</span><span>Flag unmapped items, sign or balance anomalies and adjustments that do not tie to the return, so exceptions are reviewed — not buried.</span></li>
+                <li><span class="bullet-label">Compliance</span><span>Review the extracted return data for compliance: completeness of schedules, consistency between Schedule 1 and supporting schedules, and unusual or missing items flagged for follow-up before filing positions are relied on.</span></li>
                 <li><span class="bullet-label">Cross-check</span><span>Support the surrounding RTP checks: Sch 4 loss continuity vs. provision balances, Sch 8/13 CCA and reserves, and Sch 130 EIFEL data under ITA ss. 18.2 and 18.21.</span></li>
                 <li><span class="bullet-label">Review</span><span>Human reviewer confirms each true-up with traceability from OneSource back to the as-filed Schedule 1 line — automation prepares, judgment decides.</span></li>
               </ul>
@@ -79,6 +81,7 @@
             <span class="project-arrow">→</span>
           </div>
           <p class="project-tagline">Reg 105 withholding reviewed from source data through CRA reconciliation.</p>
+          <div class="project-visual" role="img" aria-label="Animated illustration: invoice withholding checked and reconciled to CRA"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="40" y="25" width="110" height="130" rx="8" class="pv-card"/><line x1="60" y1="55" x2="130" y2="55" class="pv-line"/><line x1="60" y1="80" x2="130" y2="80" class="pv-line pv-delay1"/><line x1="60" y1="105" x2="110" y2="105" class="pv-line pv-delay2"/><rect x="40" y="25" width="110" height="130" rx="8" class="pv-scanbox"/><line x1="45" y1="35" x2="145" y2="35" class="pv-scan"/><path d="M160 90 C 250 90, 280 90, 350 90" class="pv-flow"/><circle cx="255" cy="90" r="34" class="pv-ring"/><text x="255" y="102" text-anchor="middle" class="pv-big">%</text><path d="M390 90 L470 90" class="pv-flow pv-delay1"/><rect x="480" y="35" width="120" height="110" rx="10" class="pv-card"/><path d="M515 92 l18 18 l34 -40" class="pv-check"/><text x="540" y="132" text-anchor="middle" class="pv-small">CRA rec</text></svg></div>
           <div class="project-tags">
             <span class="tag">Reg 105</span><span class="tag">Invoice review</span><span class="tag">Power Query</span><span class="tag">CRA reconciliation</span><span class="tag">WHT</span>
           </div>
@@ -109,6 +112,7 @@
             <span class="project-arrow">→</span>
           </div>
           <p class="project-tagline">Snowflake Streamlit workflow that turns SAP withholding data into review-ready workpapers, NR4 renderings, requisitions and export packages.</p>
+          <div class="project-visual" role="img" aria-label="Animated illustration: Snowflake data flowing into an app and NR4 output"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><ellipse cx="105" cy="45" rx="62" ry="18" class="pv-card"/><path d="M43 45 v80 c0 10 28 18 62 18 s62 -8 62 -18 v-80" class="pv-card"/><path d="M43 85 c0 10 28 18 62 18 s62 -8 62 -18" class="pv-line"/><path d="M180 90 C 250 90, 270 90, 330 90" class="pv-flow"/><circle cx="255" cy="90" r="6" class="pv-dot"/><rect x="340" y="30" width="150" height="120" rx="10" class="pv-card"/><line x1="340" y1="58" x2="490" y2="58" class="pv-line"/><rect x="360" y="75" width="34" height="55" class="pv-bar"/><rect x="405" y="90" width="34" height="40" class="pv-bar pv-delay1"/><rect x="450" y="68" width="28" height="62" class="pv-bar pv-delay2"/><path d="M500 90 L545 90" class="pv-flow pv-delay1"/><rect x="552" y="45" width="62" height="90" rx="8" class="pv-card"/><text x="583" y="98" text-anchor="middle" class="pv-text">NR4</text></svg></div>
           <div class="project-tags">
             <span class="tag">Part XIII</span><span class="tag">Snowflake</span><span class="tag">Streamlit</span><span class="tag">SAP data</span><span class="tag">Python</span><span class="tag">WHT</span><span class="tag">NR4 rendering</span><span class="tag">One-click exports</span>
           </div>
@@ -140,6 +144,7 @@
             <span class="project-arrow">→</span>
           </div>
           <p class="project-tagline">Multi-entity instalment review with consistent method selection and cash tax visibility.</p>
+          <div class="project-visual" role="img" aria-label="Animated illustration: instalment calendar turning into cash tax bars"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="55" y="30" width="190" height="125" rx="10" class="pv-card"/><line x1="55" y1="62" x2="245" y2="62" class="pv-line"/><circle cx="85" cy="88" r="9" class="pv-dot"/><circle cx="127" cy="88" r="9" class="pv-dot pv-delay1"/><circle cx="169" cy="88" r="9" class="pv-dot pv-delay2"/><circle cx="211" cy="88" r="9" class="pv-dot"/><circle cx="85" cy="122" r="9" class="pv-dot pv-delay1"/><circle cx="127" cy="122" r="9" class="pv-dot pv-delay2"/><circle cx="169" cy="122" r="9" class="pv-dot"/><circle cx="211" cy="122" r="9" class="pv-dot pv-delay1"/><path d="M265 92 L340 92" class="pv-flow"/><rect x="360" y="95" width="42" height="60" class="pv-bar"/><rect x="420" y="70" width="42" height="85" class="pv-bar pv-delay1"/><rect x="480" y="45" width="42" height="110" class="pv-bar pv-delay2"/><line x1="350" y1="155" x2="560" y2="155" class="pv-line"/><text x="455" y="175" text-anchor="middle" class="pv-small">cash tax visibility</text></svg></div>
           <div class="project-tags">
             <span class="tag">Spreadsheet</span><span class="tag">ITA s. 157</span><span class="tag">Instalments</span><span class="tag">Cash tax</span><span class="tag">Provincial allocation</span>
           </div>
@@ -170,6 +175,7 @@
             <span class="project-arrow">→</span>
           </div>
           <p class="project-tagline">Centralized view of filing status, deadlines, documents and review follow-up across an entity portfolio.</p>
+          <div class="project-visual" role="img" aria-label="Animated illustration: tax operations dashboard with status, deadlines and progress"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><rect x="60" y="28" width="520" height="128" rx="12" class="pv-card"/><line x1="60" y1="58" x2="580" y2="58" class="pv-line"/><circle cx="88" cy="43" r="6" class="pv-dot"/><circle cx="112" cy="43" r="6" class="pv-dot pv-delay1"/><circle cx="136" cy="43" r="6" class="pv-dot pv-delay2"/><rect x="90" y="78" width="130" height="58" rx="8" class="pv-panel"/><rect x="245" y="78" width="130" height="58" rx="8" class="pv-panel"/><rect x="400" y="78" width="150" height="58" rx="8" class="pv-panel"/><path d="M110 118 l14 14 l26 -30" class="pv-check"/><circle cx="310" cy="107" r="24" class="pv-ring"/><path d="M310 107 L310 88 M310 107 L324 114" class="pv-line"/><rect x="422" y="96" width="105" height="10" rx="5" class="pv-progress"/><rect x="422" y="118" width="72" height="10" rx="5" class="pv-progress pv-delay1"/></svg></div>
           <div class="project-tags">
             <span class="tag">Dashboard</span><span class="tag">Entity tracker</span><span class="tag">Compliance tracker</span><span class="tag">Documents</span><span class="tag">Activity log</span><span class="tag">Review workflow</span>
           </div>
@@ -200,6 +206,7 @@
             <span class="project-arrow">→</span>
           </div>
           <p class="project-tagline">SharePoint tax files organized by metadata and naming standards so support can be retrieved faster.</p>
+          <div class="project-visual" role="img" aria-label="Animated illustration: tax files organized with floating metadata tags"><svg viewBox="0 0 640 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M70 60 h90 l18 22 h120 v78 H70 z" class="pv-card"/><path d="M70 82 h228" class="pv-line"/><g class="pv-float"><rect x="350" y="38" width="105" height="36" rx="18" class="pv-tag"/><text x="402" y="61" text-anchor="middle" class="pv-small">entity</text></g><g class="pv-float pv-delay1"><rect x="470" y="82" width="105" height="36" rx="18" class="pv-tag"/><text x="522" y="105" text-anchor="middle" class="pv-small">tax year</text></g><g class="pv-float pv-delay2"><rect x="360" y="122" width="130" height="36" rx="18" class="pv-tag"/><text x="425" y="145" text-anchor="middle" class="pv-small">jurisdiction</text></g><path d="M305 95 C 330 95, 335 60, 350 56 M305 110 C 380 110, 430 102, 470 100" class="pv-flow"/></svg></div>
           <div class="project-tags">
             <span class="tag">SharePoint</span><span class="tag">Metadata</span><span class="tag">Naming convention</span><span class="tag">Auto-tagging</span><span class="tag">Codex</span><span class="tag">File retrieval</span>
           </div>

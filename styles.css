@@ -1164,3 +1164,41 @@ html:not(.js-enabled) .tile:hover .tile-detail {
   .flow-steps li { grid-template-columns: 2.5rem 1fr; }
   .flow-steps p { grid-column: 2; }
 }
+
+
+/* Animated project illustrations */
+.hero-visual img { animation: pvFloat 6s ease-in-out infinite; }
+.project-visual { margin: 1.1rem 0 0.4rem; border: 1px solid var(--rule); border-radius: 14px; background: linear-gradient(135deg, #fffdf8, #f6f1e7); overflow: hidden; transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease; }
+.project:hover .project-visual, .flagship:hover .project-visual { transform: translateY(-3px); border-color: var(--accent-soft); box-shadow: 0 14px 34px rgba(194,65,12,.10); }
+.project-visual svg { display: block; width: 100%; height: auto; }
+.flagship-visual { margin-bottom: 1.4rem; }
+.pv-card { fill: #ffffff; stroke: #ddd5c4; stroke-width: 2; }
+.pv-panel { fill: #faf6ec; stroke: #e6ddcb; stroke-width: 2; }
+.pv-line { stroke: #d8cfba; stroke-width: 3; stroke-linecap: round; }
+.pv-scanbox { fill: none; stroke: none; }
+.pv-scan { stroke: var(--accent); stroke-width: 3; stroke-linecap: round; opacity: .85; animation: pvScan 2.8s ease-in-out infinite; }
+.pv-flow { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 7 9; animation: pvDash 1.15s linear infinite; }
+.pv-dot { fill: var(--accent); transform-box: fill-box; transform-origin: center; animation: pvPulse 1.8s ease-in-out infinite; }
+.pv-ring { fill: #fff7ed; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 8 7; transform-box: fill-box; transform-origin: center; animation: pvSpin 9s linear infinite; }
+.pv-check { fill: none; stroke: #15803d; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 60; stroke-dashoffset: 60; animation: pvCheck 2.6s ease-in-out infinite; }
+.pv-bar { fill: var(--accent); opacity: .82; transform-box: fill-box; transform-origin: bottom; animation: pvGrow 2.4s ease-in-out infinite; }
+.pv-progress { fill: var(--accent); opacity: .75; transform-box: fill-box; transform-origin: left; animation: pvProgress 2.6s ease-in-out infinite; }
+.pv-tag { fill: #fff7ed; stroke: var(--accent-soft); stroke-width: 2; }
+.pv-float { animation: pvFloat 3.6s ease-in-out infinite; }
+.pv-text { font: 500 21px Inter, sans-serif; fill: var(--ink); }
+.pv-small { font: 500 16px Inter, sans-serif; fill: var(--ink-soft); }
+.pv-big { font: 600 34px Inter, sans-serif; fill: var(--accent); }
+.pv-delay1 { animation-delay: .45s !important; }
+.pv-delay2 { animation-delay: .9s !important; }
+@keyframes pvDash { to { stroke-dashoffset: -16; } }
+@keyframes pvScan { 0%,100% { transform: translateY(0); opacity: .25; } 50% { transform: translateY(112px); opacity: .95; } }
+@keyframes pvPulse { 0%,100% { transform: scale(1); opacity: .65; } 50% { transform: scale(1.45); opacity: 1; } }
+@keyframes pvSpin { to { transform: rotate(360deg); } }
+@keyframes pvCheck { 0%,25% { stroke-dashoffset: 60; } 55%,100% { stroke-dashoffset: 0; } }
+@keyframes pvGrow { 0%,100% { transform: scaleY(.72); } 50% { transform: scaleY(1); } }
+@keyframes pvProgress { 0%,100% { transform: scaleX(.55); } 50% { transform: scaleX(1); } }
+@keyframes pvFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@media (prefers-reduced-motion: reduce) {
+  .hero-visual img, .project-visual *, .pv-float { animation: none !important; }
+  .pv-check { stroke-dashoffset: 0; }
+}
