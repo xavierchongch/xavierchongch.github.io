@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Process Improvement | Xavier Chong Portfolio</title>
-<meta name="description" content="Tax process improvement for T2, Reg 105, Part XIII Snowflake automation, instalment, dashboard and document retrieval work — focused on accuracy, review quality and recurring process efficiency." />
+<title>AI &amp; Automation Projects | Xavier Chong</title>
+<meta name="description" content="AI and automation projects built by Xavier Chong for tax: T2 Schedule 1 extraction mapped into OneSource Tax Provision for RTP, Part XIII Snowflake platform, Reg 105, instalment and dashboard tools." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,16 +16,16 @@
 </head>
 <body>
 <nav id="nav"><div class="container">
-  <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit;">Xavier Chong&nbsp;&middot;&nbsp;<em>Portfolio</em></a></div>
-  <div class="nav-links"><a href="index.html">Home</a><a href="provision.html">Tax Provision</a><a href="tax.html">Tax Compliance</a><a href="automation.html"  class="active">Process Improvement</a></div>
+  <div class="logo"><a href="index.html" style="text-decoration:none;color:inherit;">Xavier Chong&nbsp;&middot;&nbsp;<em>Tax × AI</em></a></div>
+  <div class="nav-links"><a href="index.html">Home</a><a href="provision.html">Tax Provision</a><a href="tax.html">Tax Compliance</a><a href="automation.html"  class="active">AI &amp; Automation</a></div>
 </div></nav>
 
 <header class="hero">
   <div class="container">
     <div>
-      <div class="hero-meta">Process Improvement</div>
-      <h1>Better tax work starts with <em>consistent inputs</em>.</h1>
-      <p>I improve recurring tax processes by making source data easier to review, reconciliations easier to follow and outputs more reliable for close, filing and audit support.</p>
+      <div class="hero-meta">AI &amp; Automation Projects</div>
+      <h1>I build tools that turn tax documents into <em>review-ready data</em>.</h1>
+      <p>From AI-assisted T2 extraction to a Snowflake withholding platform, these are tools I developed to remove manual re-keying from tax work — while keeping controls, reconciliations and human review at the centre.</p>
     </div>
     <div class="hero-visual">
       <img src="automation_visual.svg" alt="Abstract tax process improvement visual" />
@@ -36,8 +36,8 @@
 
 <section>
   <div class="container">
-    <div class="section-label reveal">Recurring Processes</div>
-    <h2 class="section-title reveal">Practical improvements that make tax work <em>more reliable</em>.</h2>
+    <div class="section-label reveal">Selected Projects</div>
+    <h2 class="section-title reveal">AI and automation tools that make tax work <em>more reliable</em>.</h2>
 
     <div class="projects reveal">
 
@@ -45,26 +45,26 @@
         <div class="project-num">01 / 06</div>
         <div>
           <div class="project-header">
-            <h3>T2 Return Data Review</h3>
+            <h3>T2 Schedule 1 Extraction &amp; RTP Mapping Tool</h3>
             <span class="project-arrow">→</span>
           </div>
-          <p class="project-tagline">T2 return data reviewed consistently for RTP and provision support.</p>
+          <p class="project-tagline">AI extraction of T2 Schedule 1 adjustments, automatically mapped into OneSource Tax Provision for return-to-provision review.</p>
           <div class="project-tags">
-            <span class="tag">T2</span><span class="tag">OneSource Tax Provision</span><span class="tag">RTP</span><span class="tag">GIFI</span><span class="tag">Sch 1</span><span class="tag">Sch 4</span><span class="tag">Sch 8</span><span class="tag">EIFEL</span>
+            <span class="tag">AI extraction</span><span class="tag">T2 Schedule 1</span><span class="tag">Mapping engine</span><span class="tag">OneSource Tax Provision</span><span class="tag">RTP</span><span class="tag">Sch 4</span><span class="tag">Sch 8</span><span class="tag">EIFEL</span>
           </div>
           <div class="project-detail">
             <div class="project-detail-inner">
-              <p>Standardized review of T2 corporate return data across a large entity portfolio, with key return items tied into OneSource Tax Provision workpapers. The result is faster RTP review with clearer support for each adjustment.</p>
+              <p><strong>The problem:</strong> RTP review meant manually reading T2 Schedule 1 adjustments entity by entity and re-mapping them into OneSource Tax Provision categories — slow, inconsistent and hard to trace. <strong>The tool:</strong> I developed an extraction and mapping workflow that pulls Schedule 1 information from the as-filed T2, maps each adjustment to its provision category and adjustment code, and presents a reviewer-ready RTP package tied back to the return.</p>
               <figure class="prototype-preview">
                 <img src="automation_t2_extract.svg" alt="T2 return review interface showing adjustment code mapping" loading="lazy" />
                 <figcaption class="prototype-badge">Prototype for demo only</figcaption>
               </figure>
               <ul class="project-bullets">
-                <li><span class="bullet-label">Sch 1</span><span>Map return adjustments to provision categories so RTP items are traceable and consistently reviewed.</span></li>
-                <li><span class="bullet-label">Sch 4</span><span>Compare loss continuity against provision balances to identify whether a true-up is needed.</span></li>
-                <li><span class="bullet-label">Sch 8 &amp; 13</span><span>Review CCA claims and reserve balances against supporting workpapers and Schedule 1 treatment.</span></li>
-                <li><span class="bullet-label">Sch 130</span><span>Review EIFEL data to confirm the interest deductibility position is captured under ITA ss. 18.2 and 18.21.</span></li>
-                <li><span class="bullet-label">Tax due</span><span>Use tax payable and payment history to support instalments, cash tax analysis and tax payable rollforward reconciliation.</span></li>
+                <li><span class="bullet-label">Extract</span><span>Extract Schedule 1 line items, descriptions and amounts from T2 returns into structured data, instead of manual re-keying.</span></li>
+                <li><span class="bullet-label">Map</span><span>Automatically map each adjustment to OneSource Tax Provision categories and adjustment codes, with permanent vs. temporary treatment identified for RTP.</span></li>
+                <li><span class="bullet-label">Validate</span><span>Flag unmapped items, sign or balance anomalies and adjustments that do not tie to the return, so exceptions are reviewed — not buried.</span></li>
+                <li><span class="bullet-label">Cross-check</span><span>Support the surrounding RTP checks: Sch 4 loss continuity vs. provision balances, Sch 8/13 CCA and reserves, and Sch 130 EIFEL data under ITA ss. 18.2 and 18.21.</span></li>
+                <li><span class="bullet-label">Review</span><span>Human reviewer confirms each true-up with traceability from OneSource back to the as-filed Schedule 1 line — automation prepares, judgment decides.</span></li>
               </ul>
             </div>
           </div>
@@ -229,9 +229,13 @@
 <!-- STACK -->
 <section style="background: var(--card);">
   <div class="container">
-    <div class="section-label reveal">Supporting Skills</div>
-    <h2 class="section-title reveal">Applications I use to support <em>tax work</em>.</h2>
+    <div class="section-label reveal">How I Build</div>
+    <h2 class="section-title reveal">The stack behind the <em>projects</em>.</h2>
     <div class="expertise-grid reveal">
+      <div class="expertise-item">
+        <h4>AI-Assisted Extraction &amp; Mapping</h4>
+        <p>Used to extract structured data from tax returns and documents and map it into provision and compliance systems, with validation flags and human review built in.</p>
+      </div>
       <div class="expertise-item">
         <h4>Snowflake + Streamlit</h4>
         <p>Used to move recurring tax workpapers into governed apps with direct source data, controlled refreshes and review-ready outputs.</p>
