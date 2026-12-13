@@ -27,8 +27,17 @@
       <h1>I build tools that turn tax documents into <em>review-ready data</em>.</h1>
       <p>From AI-assisted T2 extraction to a Snowflake withholding platform, these are tools I developed to remove manual re-keying from tax work — while keeping controls, reconciliations and human review at the centre.</p>
     </div>
-    <div class="hero-visual">
-      <img src="automation_visual.svg" alt="Abstract tax process improvement visual" />
+    <div class="hero-visual hero-art" role="img" aria-label="Animated illustration: extract, map, validate and review pipeline">
+      <svg viewBox="0 0 560 440" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <defs>
+          <linearGradient id="bgAuto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset=".55" stop-color="#f7ead9"/><stop offset="1" stop-color="#efd9c3"/></linearGradient>
+          <linearGradient id="acAuto" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ea580c"/><stop offset="1" stop-color="#9a3412"/></linearGradient>
+        </defs>
+        <rect x="8" y="8" width="544" height="424" rx="28" fill="url(#bgAuto)"/>
+        <circle cx="470" cy="70" r="95" fill="#ffffff" opacity=".35"/>
+        <circle cx="80" cy="390" r="80" fill="#ffffff" opacity=".28"/>
+        <g class="pv-float"><rect x="55" y="150" width="96" height="110" rx="16" class="pv-card"/><circle cx="103" cy="190" r="17" class="pv-dot"/><text x="103" y="238" text-anchor="middle" class="pv-small">Extract</text></g><g class="pv-float pv-delay1"><rect x="173" y="150" width="96" height="110" rx="16" class="pv-card"/><circle cx="221" cy="190" r="17" class="pv-dot pv-delay1"/><text x="221" y="238" text-anchor="middle" class="pv-small">Map</text></g><g class="pv-float"><rect x="291" y="150" width="96" height="110" rx="16" class="pv-card"/><circle cx="339" cy="190" r="17" class="pv-dot"/><text x="339" y="238" text-anchor="middle" class="pv-small">Validate</text></g><g class="pv-float pv-delay1"><rect x="409" y="150" width="96" height="110" rx="16" class="pv-card"/><circle cx="457" cy="190" r="17" class="pv-dot pv-delay1"/><text x="457" y="238" text-anchor="middle" class="pv-small">Review</text></g><path d="M151 205 H173 M269 205 H291 M387 205 H409" class="pv-flow"/><text x="280" y="95" text-anchor="middle" font-family="Fraunces,serif" font-size="34" fill="#1a1a1a">documents → review-ready data</text><rect x="95" y="320" width="370" height="14" rx="7" fill="#e7dcc8"/><rect x="95" y="320" width="370" height="14" rx="7" class="pv-progress"/><text x="280" y="372" text-anchor="middle" class="pv-small">controls · reconciliations · human judgment</text>
+      </svg>
     </div>
   </div>
   <div class="hero-scroll">scroll<span></span></div>
@@ -56,10 +65,6 @@
           <div class="project-detail">
             <div class="project-detail-inner">
               <p><strong>The problem:</strong> RTP review meant manually reading T2 Schedule 1 adjustments entity by entity and re-mapping them into OneSource Tax Provision categories, while compliance review re-checked much of the same return data separately — slow, inconsistent and hard to trace. <strong>The tool:</strong> I developed a T2 export and extraction workflow that pulls Schedule 1 information from the as-filed return once, maps each adjustment to its provision category and adjustment code for RTP, and runs compliance checks over the same structured data, presenting one reviewer-ready package tied back to the return.</p>
-              <figure class="prototype-preview">
-                <img src="automation_t2_extract.svg" alt="T2 return review interface showing adjustment code mapping" loading="lazy" />
-                <figcaption class="prototype-badge">Prototype for demo only</figcaption>
-              </figure>
               <ul class="project-bullets">
                 <li><span class="bullet-label">Extract</span><span>Extract Schedule 1 line items, descriptions and amounts from T2 returns into structured data, instead of manual re-keying.</span></li>
                 <li><span class="bullet-label">Map</span><span>Automatically map each adjustment to OneSource Tax Provision categories and adjustment codes, with permanent vs. temporary treatment identified for RTP.</span></li>
@@ -88,10 +93,6 @@
           <div class="project-detail">
             <div class="project-detail-inner">
               <p>Enhanced Regulation 105 withholding review by standardizing source data, invoice review and reconciliation steps. This reduced manual handling and made variances easier to identify before remittance and reporting.</p>
-              <figure class="prototype-preview">
-                <img src="automation_reg105.svg" alt="Reg 105 review interface showing withholding variance checks and reconciliation" loading="lazy" />
-                <figcaption class="prototype-badge">Prototype for demo only</figcaption>
-              </figure>
               <ul class="project-bullets">
                 <li><span class="bullet-label">Rollover</span><span>Carry forward the prior period workbook structure, formulas and reference data consistently.</span></li>
                 <li><span class="bullet-label">Source data</span><span>Review GL detail and supporting invoices from the source data used for withholding analysis.</span></li>
@@ -119,10 +120,6 @@
           <div class="project-detail">
             <div class="project-detail-inner">
               <p>Built a Snowflake Streamlit app that moved the Part XIII process from an Excel-centered workpaper into a governed run surface. The app reads SAP GL data through Snowflake, produces the core review tabs, renders NR4 returns, previews cheque requisitions and exports the workpaper package for review and cross-functional follow-up.</p>
-              <figure class="prototype-preview">
-                <img src="automation_partxiii.png" alt="Evolution of Part XIII workpapers from 2025 manual Excel workpapers to 2026 February Power Query workpapers and now a fully automated Snowflake platform" loading="lazy" />
-                <figcaption class="prototype-badge">Prototype for demo only</figcaption>
-              </figure>
               <ul class="project-bullets">
                 <li><span class="bullet-label">Source</span><span>Pull SAP GL data directly through Snowflake so the process no longer depends on switching systems and copying extracts into Excel.</span></li>
                 <li><span class="bullet-label">App</span><span>Centralize reusable SQL and Python logic for the dashboard, NR4 Summary, Payments Due, WHT Recon, GL Analysis and audit-trail outputs.</span></li>
@@ -151,10 +148,6 @@
           <div class="project-detail">
             <div class="project-detail-inner">
               <p>Enhanced the recurring instalment review across a large entity portfolio by aligning tax return data, provision inputs and provincial allocation support in one reviewable workbook.</p>
-              <figure class="prototype-preview">
-                <img src="automation_instalment.svg" alt="Canada instalment review interface showing instalment summary and cash deferred" loading="lazy" />
-                <figcaption class="prototype-badge">Prototype for demo only</figcaption>
-              </figure>
               <ul class="project-bullets">
                 <li><span class="bullet-label">Method</span><span>Compare prior-prior year, prior year and current year estimate methods under ITA s. 157(1).</span></li>
                 <li><span class="bullet-label">Exemption</span><span>Identify entities below the $3,000 CAD threshold and separate them for cleaner review.</span></li>
@@ -182,10 +175,6 @@
           <div class="project-detail">
             <div class="project-detail-inner">
               <p>Created a tax operations dashboard to make recurring compliance work easier to monitor and review. It brings filing status, deadlines, support documents and activity history into one organized view, using neutral entity and filing metadata that can scale across multiple tax processes.</p>
-              <figure class="prototype-preview">
-                <img src="automation_dashboard.svg" alt="Tax operations dashboard interface showing filing status, due dates, documents and review follow-up" loading="lazy" />
-                <figcaption class="prototype-badge">Prototype for demo only</figcaption>
-              </figure>
               <ul class="project-bullets">
                 <li><span class="bullet-label">Overview</span><span>Summarize due-soon filings, items in review, filed items and open follow-ups in one place.</span></li>
                 <li><span class="bullet-label">Entities</span><span>Track entity information, filing obligations, due dates and status across a recurring compliance calendar.</span></li>
@@ -213,10 +202,6 @@
           <div class="project-detail">
             <div class="project-detail-inner">
               <p>Improved the SharePoint tax document structure by moving from deeply nested folders to a flatter library supported by consistent metadata, auto-tagging and naming conventions. This made recurring workpapers, support files and review evidence easier to find and easier to maintain.</p>
-              <figure class="prototype-preview">
-                <img src="automation_metadata.svg" alt="SharePoint-style tax document library showing metadata columns, tags and naming convention checks" loading="lazy" />
-                <figcaption class="prototype-badge">Prototype for demo only</figcaption>
-              </figure>
               <ul class="project-bullets">
                 <li><span class="bullet-label">Structure</span><span>Replaced a traditional folder-heavy approach with a flatter SharePoint library supported by searchable metadata.</span></li>
                 <li><span class="bullet-label">Metadata</span><span>Used fields such as entity, document type, tax year and jurisdiction to make files easier to retrieve.</span></li>

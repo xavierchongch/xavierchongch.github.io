@@ -1202,3 +1202,13 @@ html:not(.js-enabled) .tile:hover .tile-detail {
   .hero-visual img, .project-visual *, .pv-float { animation: none !important; }
   .pv-check { stroke-dashoffset: 0; }
 }
+
+
+/* Refreshed editorial artwork (replaces dated raster/prototype images) */
+.hero-art svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 24px 44px rgba(122,63,24,.16)); }
+.hero-art { animation: pvFloat 7s ease-in-out infinite; }
+.pv-donut { transform-box: fill-box; transform-origin: center; animation: pvDonut 5s ease-in-out infinite; }
+@keyframes pvDonut { 0%,100% { stroke-dasharray: 300 490; transform: rotate(-18deg); } 50% { stroke-dasharray: 392 490; transform: rotate(14deg); } }
+.project-visual { background: radial-gradient(circle at 18% 20%, rgba(255,255,255,.95), transparent 34%), linear-gradient(135deg,#fffaf0,#f6e8d5 58%,#efdbc4); border-radius: 18px; box-shadow: inset 0 1px 0 rgba(255,255,255,.8); }
+.project-visual svg { padding: 6px 10px; box-sizing: border-box; }
+@media (prefers-reduced-motion: reduce) { .hero-art, .pv-donut { animation: none !important; } }
